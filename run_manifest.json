@@ -1,0 +1,16 @@
+{
+  "ticker": "MSFT",
+  "source": "Yahoo Finance via yfinance (live download saved to snapshot)",
+  "extraction_date": "2026-12-19 05:12 UTC",
+  "date_range": "2021-01-04 to 2025-12-31",
+  "train_window": "2021-03-16 to 2025-01-13 (n=963)",
+  "test_window": "2025-01-15 to 2025-12-30 (n=241)",
+  "lr_equation": "Price_(t+1) = 5.3451 + (1.2449)*MA20 + (-0.2577)*MA50",
+  "rf_best_params": {
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "n_estimators": 200
+  },
+  "test_pct_above_train_max": 60.17,
+  "seed": 42
+}

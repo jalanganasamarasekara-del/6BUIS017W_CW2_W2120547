@@ -1,0 +1,4 @@
+Model,MAE ($),RMSE ($),R2,MSE Skill vs Naive
+Naive Baseline (Price_t),4.4777,6.52,0.9835,0.0
+"Linear Regression (MA20, MA50)",11.4675,15.2245,0.9098,-4.4525
+"Random Forest (MA20, EMA20, MA50, RSI14)",42.1703,50.4412,0.0102,-58.8522
